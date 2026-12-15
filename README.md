@@ -58,6 +58,7 @@ Invoke-RestMethod `
 ---
 ## 专业版
 - tg群  https://t.me/wecomapi
+- Q: 1332356386
 ## 专业版支持功能
 ### 账号与联系人
 - 获取个人信息
